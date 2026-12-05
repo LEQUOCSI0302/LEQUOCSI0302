@@ -78,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 1,
-      "value": 23
+      "value": 24
     },
     {
       "id": "early-bird",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 0,
@@ -493,5 +498,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-04T23:53:06.038Z"
+  "syncedAt": "2026-12-05T23:13:14.269Z"
 }
