@@ -2,7 +2,7 @@
   "login": "LEQUOCSI0302",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.875350822286711,
+  "overallPercentile": 0.8774907729995042,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 56,
+      "value": 61,
       "rank": "S",
-      "percentile": 0.965927584594461
+      "percentile": 0.969706835611444
     },
     {
       "code": "INT",
@@ -61,17 +61,17 @@
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 52
+      "value": 57
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 39
+      "value": 44
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 52
+      "value": 57
     },
     {
       "id": "relentless",
@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 33
+      "value": 36
     },
     {
       "id": "gate-opener",
@@ -150,13 +150,13 @@
     },
     {
       "id": "diligent",
-      "tier": 1,
-      "value": 51
+      "tier": 0,
+      "value": 49
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 10
+      "value": 11
     },
     {
       "id": "perfect-week",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 61
+      "value": 64
     },
     {
       "id": "boss-slayer",
@@ -176,7 +176,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 6
+      "value": 7
     },
     {
       "id": "collector",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-12",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-11",
         "cleared": 0,
@@ -480,17 +485,12 @@
         "date": "2026-10-13",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-12",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 10,
-    "run": 0,
+    "perfectDays": 11,
+    "run": 1,
     "bestRun": 5,
-    "questsDone": 61,
+    "questsDone": 64,
     "bosses": [
       "2026-11-02",
       "2026-10-26",
@@ -498,7 +498,7 @@
       "2026-10-12",
       "2026-10-05"
     ],
-    "escapes": 6,
+    "escapes": 7,
     "kinds": [
       "contribute",
       "commit",
@@ -511,5 +511,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-12T08:44:33.580Z"
+  "syncedAt": "2026-12-13T06:50:36.346Z"
 }
