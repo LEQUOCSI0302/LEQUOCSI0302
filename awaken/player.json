@@ -2,7 +2,7 @@
   "login": "LEQUOCSI0302",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8774907729995042,
+  "overallPercentile": 0.8776885486876044,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 176,
+      "value": 177,
       "rank": "B",
-      "percentile": 0.7941832939525291
+      "percentile": 0.795217244517149
     },
     {
       "code": "AGI",
@@ -50,6 +50,13 @@
   ],
   "events": [
     {
+      "kind": "achievement",
+      "subject": "diligent",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-16T23:25:35.302Z"
+    },
+    {
       "kind": "level",
       "subject": "Level",
       "from": "10",
@@ -76,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 176
+      "value": 177
     },
     {
       "id": "unbroken",
@@ -150,8 +157,8 @@
     },
     {
       "id": "diligent",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "daily-grinder",
@@ -166,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 66
+      "value": 67
     },
     {
       "id": "boss-slayer",
@@ -176,7 +183,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "collector",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-16",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-15",
         "cleared": 0,
@@ -480,17 +492,12 @@
         "date": "2026-10-17",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-16",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 11,
     "run": 0,
     "bestRun": 5,
-    "questsDone": 66,
+    "questsDone": 67,
     "bosses": [
       "2026-11-02",
       "2026-10-26",
@@ -498,7 +505,7 @@
       "2026-10-12",
       "2026-10-05"
     ],
-    "escapes": 7,
+    "escapes": 8,
     "kinds": [
       "contribute",
       "commit",
@@ -511,5 +518,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-16T08:01:15.477Z"
+  "syncedAt": "2026-12-16T23:25:35.302Z"
 }
