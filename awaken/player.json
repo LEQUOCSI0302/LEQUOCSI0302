@@ -2,7 +2,7 @@
   "login": "LEQUOCSI0302",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8791849556207113,
+  "overallPercentile": 0.8793805509878402,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 178,
+      "value": 179,
       "rank": "B",
-      "percentile": 0.7962423943829294
+      "percentile": 0.7972588532886731
     },
     {
       "code": "AGI",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 178
+      "value": 179
     },
     {
       "id": "unbroken",
@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 37
+      "value": 36
     },
     {
       "id": "gate-opener",
@@ -120,8 +120,8 @@
     },
     {
       "id": "polyglot",
-      "tier": 2,
-      "value": 5
+      "tier": 1,
+      "value": 4
     },
     {
       "id": "star-collector",
@@ -151,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 50
+      "value": 51
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 11
+      "value": 12
     },
     {
       "id": "perfect-week",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 70
+      "value": 73
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 1,
@@ -480,17 +485,12 @@
         "date": "2026-10-22",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-21",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 11,
-    "run": 0,
+    "perfectDays": 12,
+    "run": 1,
     "bestRun": 5,
-    "questsDone": 70,
+    "questsDone": 73,
     "bosses": [
       "2026-12-14",
       "2026-11-02",
@@ -512,5 +512,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-20T20:34:11.375Z"
+  "syncedAt": "2026-12-21T23:33:20.227Z"
 }
