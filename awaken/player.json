@@ -48,15 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "diligent",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-16T23:25:35.302Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 0,
@@ -480,11 +477,6 @@
         "date": "2026-10-25",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-24",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 13,
@@ -512,5 +504,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-23T21:55:07.702Z"
+  "syncedAt": "2026-12-24T21:57:50.347Z"
 }
